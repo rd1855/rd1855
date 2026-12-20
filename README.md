@@ -131,7 +131,7 @@ An Infrastructure as Code project focused on repeatable cloud provisioning and a
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rd1855&bg_color=0D1117&color=00C7FF&line=0077FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution graph"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rd1855&bg_color=0D1117&color=00C7FF&line=0077FF&point=FFFFFF&area=true&hide_border=true" alt="Rohit Desai's GitHub contribution graph"/>
 
 </div>
 
